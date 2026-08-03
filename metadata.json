@@ -1,0 +1,10 @@
+{
+  "name": "AI Document Extractor",
+  "description": "Extract structured information from documents like Marks Memos, ID Cards, Passports, and Licenses using Gemini Vision.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

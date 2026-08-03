@@ -1,0 +1,50 @@
+name: ai_extractor
+description: "A production-ready Flutter version of DocExtract AI - Intelligent Document Extraction application."
+publish_to: 'none'
+version: 1.0.4+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management & DI
+  provider: ^6.1.2
+
+  # Networking & HTTP
+  http: ^1.2.0
+
+  # Storage & Persistence
+  shared_preferences: ^2.2.2
+
+  # Document & File Selection
+  file_picker: ^8.0.0
+  image_picker: ^1.0.7
+  camera: ^0.10.5+9
+
+  # Rendering & Assets
+  flutter_svg: ^2.0.10+1
+  lucide_icons: ^0.257.0
+
+  # Utilities
+  path_provider: ^2.1.2
+  cross_file: ^0.3.4
+  intl: ^0.19.0
+  pdf: ^3.10.8
+  printing: ^5.13.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/images/
